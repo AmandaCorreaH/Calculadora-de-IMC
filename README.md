@@ -12,8 +12,8 @@ Uma aplicação web desenvolvida com **HTML, CSS e JavaScript** para calcular o 
 
 ## Demonstração
 
-🔗 **Acesse o projeto:**
-https://seu-usuario.github.io/nome-do-repositorio/
+**Acesse o projeto:**
+[https://seu-usuario.github.io/nome-do-repositorio/](https://calculadora-de-imc-flame-eight.vercel.app/)
 
 ---
 
