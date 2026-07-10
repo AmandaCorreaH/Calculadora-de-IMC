@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="style/global.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div>
+        <span class="dot vanilla"></span>Saúde & Bem-estar.
+        </div>
+        <h1>Calculadora de IMC</h1>
+        <p>Índice de Massa Corporal — uma referência clínica para avaliar <br>o peso em relação à altura.</p>
+    </header>
+    <main>
+        <section class="convert">
+            <div class="title">
+                <p>Métrico (kg / cm)</p>
+            </div>
+                <form class="convert-form">
+                    <div class="field">
+                    <label for="height">Altura</label>
+                    <div class="input-wrapper">
+                        <input type="text" name="height" id="height" required placeholder="1,70">
+                        <span>cm</span>
+                    </div>
+                    </div>
+                    <div class="field">
+                    <label for="weight">Peso</label>
+                    <div class="input-wrapper">
+                        <input type="text" name="Weight" id="weight" required placeholder="70">
+                        <span>kg</span>
+                    </div>
+                    </div>
+                    <button type="submit" class="button" id="button">Calcular IMC</button> 
+                </form>
+                <div class="result hidden">
+                    <div class="header-result">
+                        <h2 id="ressult">20.1</h2>
+                        <span>kg/m²</span>
+                        <p class="classification">Peso Normal</p>
+                    </div>
+                    <div class="info">
+                        <h4>Seu peso está dentro da faixa saudável recomendada.</h4>
+                        <p>Mantenha seus hábitos saudáveis com alimentação balanceada e atividade física regular.</p>
+                    </div>
+                    <div class="interval">
+                        <div class="health-info">
+                            <p class="indicator">Intervalo de peso saudável</p>
+                            <span class="min-max-result">45.0 – 60.6 kg</span>
+                        </div>
+                        <div class="index-height">
+                            <span>Perder</span>
+                            <p class="value-height">12</p>
+                        </div>
+                    </div>
+                    <button id="recalculate">Recalcular</button>
+                </div>
+        </section>
+        <section class="metric-table">
+            <div class="card">
+                 <div class="header">
+                    <h2>Tabela de Referência</h2>
+                    <span>OMS / WHO</span>
+                 </div>
+                 <div class="row">
+                    <div class="classification">
+                        <span class="dot blue"></span>
+                        Abaixo do Peso
+                    </div>
+                    <div class="value">
+                        <p> < 18.5</p>
+                    </div>
+                 </div>
+                 <div class="row">
+                    <div class="classification">
+                        <span class="dot green"></span>
+                        Peso Normal
+                    </div>
+                    <div class="value">
+                        <p>18.5 – 24.9</p>
+                    </div>
+                 </div>
+                 <div class="row">
+                    <div class="classification">
+                        <span class="dot yellow"></span>
+                        Sobrepeso
+                    </div>
+                    <div class="value">
+                        <p>25 – 29.9</p>
+                    </div>
+                 </div>
+                 <div class="row">
+                    <div class="classification">
+                        <span class="dot orange"></span>
+                        Obesidade Grau I
+                    </div>
+                    <div class="value">
+                        <p>30 – 34.9</p>
+                    </div>
+                 </div>
+                 <div class="row">
+                    <div class="classification">
+                        <span class="dot pink"></span>
+                        Obesidade Grau II
+                    </div>
+                    <div class="value">
+                        <p>35 – 39.9</p>
+                    </div>
+                 </div>
+                 <div class="row">
+                    <div class="classification">
+                        <span class="dot purple"></span>
+                        Obesidade Grau III
+                    </div>
+                    <div class="value">
+                        <p>≥ 40</p>
+                    </div>
+                 </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <p>Esta calculadora é uma ferramenta de referência educacional.</p>
+            <p>Consulte sempre um profissional de saúde para orientação individualizada.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
